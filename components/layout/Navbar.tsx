@@ -40,21 +40,12 @@ export default function Navbar() {
                 <a
                   key={link.href}
                   href={link.href}
-                  className="text-white/80 hover:text-white text-sm font-medium transition-colors"
-                  style={{ "--tw-text-opacity": "1" } as React.CSSProperties}
-                  onMouseEnter={(e) => (e.currentTarget.style.color = "#2ecc71")}
-                  onMouseLeave={(e) => (e.currentTarget.style.color = "")}
+                  className="text-white/70 hover:text-[#2ecc71] text-sm font-medium transition-colors"
                 >
                   {link.label}
                 </a>
               ))}
-              <a
-                href="#contact"
-                className="btn-press inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl font-semibold text-sm shadow-lg transition-colors"
-                style={{ backgroundColor: "#2ecc71", color: "#1a1a2e" }}
-                onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#27ae60")}
-                onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "#2ecc71")}
-              >
+              <a href="#contact" className="btn-primary btn-press text-sm px-5 py-2.5">
                 Offerte aanvragen →
               </a>
             </div>
@@ -86,12 +77,7 @@ export default function Navbar() {
                 {link.label}
               </a>
             ))}
-            <a
-              href="#contact"
-              onClick={() => setOpen(false)}
-              className="btn-press inline-flex items-center justify-center gap-1.5 px-5 py-3 rounded-xl font-semibold text-sm shadow-lg"
-              style={{ backgroundColor: "#2ecc71", color: "#1a1a2e" }}
-            >
+            <a href="#contact" onClick={() => setOpen(false)} className="btn-primary btn-press">
               Offerte aanvragen →
             </a>
           </div>

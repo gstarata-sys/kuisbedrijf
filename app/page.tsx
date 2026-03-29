@@ -1,6 +1,6 @@
 import Hero from "@/components/sections/Hero";
 import Services from "@/components/sections/Services";
-import Skills from "@/components/sections/Skills";
+import Expertise from "@/components/sections/Expertise";
 import Werkwijze from "@/components/sections/Werkwijze";
 import Realisaties from "@/components/sections/Realisaties";
 import Pricing from "@/components/sections/Pricing";
@@ -14,7 +14,7 @@ export default function Home() {
     <>
       <Hero />
       <Services />
-      <Skills />
+      <Expertise />
       <Werkwijze />
       <Realisaties />
       <Pricing />

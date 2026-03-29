@@ -76,10 +76,7 @@ export default function Pricing() {
                 </ul>
                 <a
                   href={`tel:${TELEFOON_RAW}`}
-                  className="btn-press w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm transition-colors"
-                  style={{ backgroundColor: "#2ecc71", color: "#1a1a2e" }}
-                  onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#27ae60")}
-                  onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "#2ecc71")}
+                  className="btn-primary btn-press w-full"
                 >
                   <Phone size={14} />
                   Offerte aanvragen
